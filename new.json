@@ -2,9 +2,7 @@
  "firstName": "Mary",
  "LastName" : "Kurbasova",
  "age" : 23,
-"children" : []
-}
- {"type" : "dog",
+ "type" : "dog",
  "name" : "Jessi",
  "age" : 12,
  "breed" : "affenpincher"
